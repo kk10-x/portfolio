@@ -135,7 +135,7 @@ export const curated: Project[] = [
     tags: ["Python", "WebSockets", "asyncio", "ElevenLabs"],
     shape: "waveform",
     motion: 2,
-    live: "https://kk10-x.github.io/polyscribe/",
+    live: "https://bella.taile86535.ts.net:10000/polyscribe/",
     caption: "A live waveform, as the audio arrives.",
   },
   {

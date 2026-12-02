@@ -127,7 +127,7 @@
   {
     "name": "polyscribe",
     "description": "Realtime bilingual speech intelligence on ElevenLabs Scribe v2 Realtime — sub-second live captions with mid-sentence code-switching and live entity extraction, over an async two-hop WebSocket gateway.",
-    "homepage": "https://kk10-x.github.io/polyscribe/",
+    "homepage": "https://bella.taile86535.ts.net:10000/polyscribe/",
     "language": "Python",
     "topics": [
       "asyncio",
